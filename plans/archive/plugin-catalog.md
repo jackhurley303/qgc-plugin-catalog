@@ -84,7 +84,7 @@ new `validate.yml` passes `--author`, which the base branch's old script did not
   PR was closed and both branches deleted.
 
 Next: U5 in the coordinating plan,
-`/implement-unit ~/.claude/local/qgroundcontrol/plans/plugin-catalog.md U5`, Sonnet · medium · off.
+`/implement-unit ~/.claude/scope/qgroundcontrol/plans/plugin-catalog.md U5`, Sonnet · medium · off.
 This catalog plan has no rows left. Its acceptance is part of the coordinating plan's E1.
 
 ## Goal & summary
@@ -96,7 +96,7 @@ developer adds or updates their file through a PR. CI checks every PR. A merge t
 Each plugin is open source or closed source. A maintainer can review a version's source, open or
 closed, and mark that version verified. Users see both facts before they install.
 
-The coordinating plan is `~/.claude/local/qgroundcontrol/plans/plugin-catalog.md`. It owns the
+The coordinating plan is `~/.claude/scope/qgroundcontrol/plans/plugin-catalog.md`. It owns the
 order across repos and the whole-change acceptance. QDrive's release pipeline is in
 `plugins/qdrive/plans/archive/plugin-catalog.md` in the QGC fork.
 
