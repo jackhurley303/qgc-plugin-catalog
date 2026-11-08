@@ -11,7 +11,7 @@ its key. The coordinating plan's E1 and `/auto-verify` proved this plan's Change
 
 This plan runs inside one run with the coordinating plan and the QDrive plan. Its single row, CA1,
 sits after the coordinating plan's U1 in that plan's Execution order. The commands are in the
-coordinating plan's Status: `~/.claude/scope/qgroundcontrol/plans/plugin-sdk-android.md`.
+coordinating plan's Status: `~/.claude/offtree/qgroundcontrol/plans/plugin-sdk-android.md`.
 
 ## Goal & summary
 

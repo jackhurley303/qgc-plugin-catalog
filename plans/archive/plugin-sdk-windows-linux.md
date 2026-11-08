@@ -14,7 +14,7 @@ coordinating plan's K2 runs it on a real DLL. This plan has no rows left.
 
 This plan runs inside one run with the coordinating plan and the QDrive plan. Its single row, CA1,
 sits after the coordinating plan's U2 in that plan's Execution order. The commands are in the
-coordinating plan's Status: `~/.claude/scope/qgroundcontrol/plans/archive/plugin-sdk-windows-linux.md`.
+coordinating plan's Status: `~/.claude/offtree/qgroundcontrol/plans/archive/plugin-sdk-windows-linux.md`.
 
 ## Goal & summary
 
@@ -28,7 +28,7 @@ Both are additive to schema v1. A QGC build that does not know them ignores them
 
 The coordinating plan owns the order across repos, the whole-change acceptance, and the index
 contract (the "The index is the contract" section of
-`~/.claude/scope/qgroundcontrol/plans/plugin-catalog.md`, which its U2 extends). QDrive's plan,
+`~/.claude/offtree/qgroundcontrol/plans/plugin-catalog.md`, which its U2 extends). QDrive's plan,
 `~/qgroundcontrol/plugins/qdrive/plans/archive/plugin-sdk-windows-linux.md`, publishes the first entry that
 uses both additions.
 

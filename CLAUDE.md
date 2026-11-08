@@ -11,7 +11,7 @@ fork's plugin manager reads it. Python tooling only; no QGC code lives here.
   `MAINTAINERS` or `CODEOWNERS`.
 
 Plans for this repo sit in `plans/`, beside a coordinating plan in
-`~/.claude/scope/qgroundcontrol/plans/` of the same name. Doc layout: `~/.claude/rules/workflow.md`.
+`~/.claude/offtree/qgroundcontrol/plans/` of the same name. Doc layout: `~/.claude/rules/workflow.md`.
 
 ## Invariants
 
