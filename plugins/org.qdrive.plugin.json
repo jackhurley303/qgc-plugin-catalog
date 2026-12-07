@@ -111,6 +111,44 @@
           "size": 12279378
         }
       }
+    },
+    {
+      "version": "1.3.0",
+      "tier": "sdk",
+      "apiVersion": 2,
+      "hostVersion": {
+        "min": "5.0",
+        "max": ""
+      },
+      "qtVersion": "6.12",
+      "released": "2026-12-07",
+      "packages": {
+        "macos-universal": {
+          "url": "https://github.com/jackhurley303/qdrive-releases/releases/download/v1.3.0/org.qdrive.plugin-1.3.0-macos-universal.qgcplugin",
+          "sha256": "a555b23901aa80857c811464e21deacfd85191334cbbfc7de86b7429ad067177",
+          "size": 2490714
+        },
+        "windows-x64": {
+          "url": "https://github.com/jackhurley303/qdrive-releases/releases/download/v1.3.0/org.qdrive.plugin-1.3.0-windows-x64.qgcplugin",
+          "sha256": "0398cb7839a19f30b4bb75d3205cf6cf45ba8cd34798ee4a11ec374b98427b30",
+          "size": 944040
+        },
+        "linux-x64": {
+          "url": "https://github.com/jackhurley303/qdrive-releases/releases/download/v1.3.0/org.qdrive.plugin-1.3.0-linux-x64.qgcplugin",
+          "sha256": "e3964904070b454f1372cd500bd1c5eeb28d6da258e1dfbf685e21dee3cd44a6",
+          "size": 1552351
+        },
+        "linux-arm64": {
+          "url": "https://github.com/jackhurley303/qdrive-releases/releases/download/v1.3.0/org.qdrive.plugin-1.3.0-linux-arm64.qgcplugin",
+          "sha256": "754502d4315b99f958375a08a1a500200f4d376d75a21cc828552d683ac63010",
+          "size": 1487975
+        },
+        "android-arm64": {
+          "url": "https://github.com/jackhurley303/qdrive-releases/releases/download/v1.3.0/org.qdrive.plugin-1.3.0-android-arm64.qgcplugin",
+          "sha256": "c436197d62b647f47f7eecf09861c83e9c8de28189138525f83f0413debb3c32",
+          "size": 13675343
+        }
+      }
     }
   ]
 }
